@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="repare/repare.vcxproj" Id="9a8bc333-55bb-40b4-b4e5-9e94da43f0bb" />
+</Solution>
